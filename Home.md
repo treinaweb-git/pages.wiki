@@ -1,5 +1,5 @@
 # Welcome to the pages wiki!
 
-Teste 123. 123
+Teste 123.
 
 
